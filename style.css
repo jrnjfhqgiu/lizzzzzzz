@@ -1,0 +1,32 @@
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", cursive;
+  background: pink;
+  overflow: hidden;
+  text-align: center;
+}
+
+#game {
+  padding: 20px;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 24px;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  from { bottom: -50px; }
+  to { bottom: 100%; }
+}
